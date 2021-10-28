@@ -82,9 +82,9 @@ You can create a new instance of vault api with a custom default config.
 
 ```js
 const instance = vault.create({
+  axios: customAxiosInstance,
   address: 'https://vault.example.com',
   tokenPath: `${process.env.HOME}/.vault-token`,
-  isVaultRequest: true
 });
 ```
 
