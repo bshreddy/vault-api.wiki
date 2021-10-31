@@ -1,6 +1,6 @@
 The `vault-api` gives access to [Vault](https://www.vaultproject.io/) via HTTP.
 
-## The `X-Vault-Request` Header
+## `X-Vault-Request` Header
 Requests that are sent to a **Vault Agent** that is configured to use the `require_request_header` option must include the `X-Vault-Request` header entry. In, `vault-api`, `isVaultRequest` config is used to determine if `X-Vault-Request` header is added. This is added by default, unless `isVaultRequest` is set to `false`.
 
 Example code with `isVaultRequest` set to `false`:
@@ -19,7 +19,7 @@ const instance = vault.create({
 });
 ```
 
-## Help
+## `help` Method
 To retrieve the help for any API/Path within Vault, including mounted backends, auth methods, etc. use `help` method, with any path. If you have valid permission to access the path, then the help text will be return a markdown-formatted block in the `help` attribute of the response.
 
 Example Code:

@@ -12,6 +12,10 @@
 <details open>
   <summary><a href="../wiki/Engines">Engines</a></summary>
 
+- [`X-Vault-Request` Header](../wiki/Engines#x-vault-request-header)
+- [`help` Method](../wiki/Engines#help-method)
+- [Natively Supported Engines](../wiki/Engines#natively-supported-engines)
+- [Secrets Engines](../wiki/Engines#secrets-engines)
 - [Key/Value Version 1](../wiki/Key-Value-Version-1)
 - [Key/Value Version 2](../wiki/Key-Value-Version-2)
 </details>
@@ -29,6 +33,7 @@
   <summary><a href="../wiki/Advanced">Advanced</a></summary>
 
 - [Request Process](../wiki/Advanced#request-process)
+- [`getEngineName` function](../wiki/Advanced#getenginename-function)
 - [How to add custom engine](../wiki/Configs#how-to-add-custom-engine)
 - [Engine Type](../wiki/Configs#engine-type)
   - [`preRequest` function](../wiki/Configs#prerequest-function)
