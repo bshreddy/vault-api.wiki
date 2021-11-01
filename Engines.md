@@ -31,8 +31,8 @@ const res = await vault({
 ```
 
 ## Natively Supported Engines:
-  - [Key/Value Version 1](../wiki/Key-Value-V1)
-  - [Key/Value Version 2](../wiki/Key-Value-V2)
+  - [Key/Value Version 1](../wiki/Key-Value-Version-1)
+  - [Key/Value Version 2](../wiki/Key-Value-Version-2)
 
 ## Secrets Engines
 

@@ -34,10 +34,10 @@
 
 - [Request Process](../wiki/Advanced#request-process)
 - [`getEngineName` function](../wiki/Advanced#getenginename-function)
-- [How to add custom engine](../wiki/Configs#how-to-add-custom-engine)
-- [Engine Type](../wiki/Configs#engine-type)
-  - [`preRequest` function](../wiki/Configs#prerequest-function)
-  - [`postRequest` function](../wiki/Configs#postrequest-function)
+- [How to add custom engine](../wiki/Advanced#how-to-add-custom-engine)
+- [Engine Interface](../wiki/engine-interface)
+  - [`preRequest` function](../wiki/engine-interface#prerequest-function)
+  - [`postRequest` function](../wiki/engine-interface#postrequest-function)
 </details>
 
 <details open>
