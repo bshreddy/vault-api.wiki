@@ -51,7 +51,7 @@ vault({
 ```ts
 // Read data from vault
 vault({
-    method: 'read',
+    method: 'read', // method paramaeter is case-sensitive.
     path: 'secret/apiKey'
 });
 ```
@@ -59,17 +59,11 @@ vault({
 ### Request method aliases
 For convenience aliases have been provided for common methods.
 
-<!-- ##### `vault.read(url[, config])`
-##### `vault.list(url[, config])`
-##### `vault.delete(url[, config])`
-##### `vault.help(url[, config])`
-##### `vault.write(path[, data[, config]])` -->
-
-##### `vault.read(path)`
-##### `vault.list(path)`
-##### `vault.delete(path)`
-##### `vault.help(path)`
-##### `vault.write(path, data)`
+##### `vault.read(url [, config])`
+##### `vault.list(url [, config])`
+##### `vault.delete(url [, config])`
+##### `vault.help(url [, config])`
+##### `vault.write(path [, data [, config]])`
 
 ###### NOTE
 When using the alias methods `path`, `method`, and `data` properties don't need to be specified in config.
